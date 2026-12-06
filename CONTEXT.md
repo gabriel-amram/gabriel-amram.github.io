@@ -29,8 +29,8 @@ His identity is at the triangulation of engineering depth, product strategy and 
 
 ## CV philosophy
 
-- **Human CV** (`/cv/`) - concise, no keyword lists, reads as a person not a resume. Avoids over-claiming, no tech stack lists.
-- **AI CVs** - separate, role-specific detailed CVs for machine evaluation. Includes framing sentences per competency pillar, detailed initiative breakdowns (mondayCore, WorkForms, authorization), and explicit keywords for parsing.
+- **Human CVs** (`/cv/` and `/cv/technical/`) - concise, no keyword lists, reads as a person not a resume. Avoids over-claiming, no tech stack lists.
+- **AI CVs** - separate, role-specific detailed CVs for machine evaluation. Use natural prose, meaningful headings and concrete technical and organizational evidence. Avoid keyword banks, rigid problem/solution/contribution templates and defensive disclaimers.
 
 ## Key content decisions (as of July 2026)
 
@@ -59,4 +59,4 @@ Key decisions made during PDF setup:
 
 ## Dual-track CV maintenance
 
-Keep historical titles, dates and outcomes consistent across CV variants. The leadership CV retains its existing print source and PDF. The technical CV uses a dedicated print stylesheet and browser Print / Save as PDF. Update all relevant variants when facts change, while keeping emphasis distinct. Edit `scripts/ai_cv_source.json` for both detailed AI CVs, then run `python3 scripts/generate_ai_cvs.py`; `--check` verifies the checked-in output. Shared fragments hold common role metadata, WorkForms outcomes, Brew platform architecture, military service, education, languages and writing. Human CVs and PDFs remain separately maintained. The generator is a local maintenance tool only; deployment still serves static HTML. Distinguish personal implementation, collaborative decisions, team outcomes and future goals. Do not add unconfirmed or confidential details.
+Keep historical titles, dates and outcomes consistent across all CV versions. Make concise, coherent changes to every relevant version while keeping each track's emphasis distinct. Maintain the static HTML pages directly; no generation scripts or build step. The leadership CV retains its existing print source and PDF; update both together when changing the leadership human CV. The technical CV uses a dedicated print stylesheet and browser Print / Save as PDF. Show personal implementation, collaborative decisions and team outcomes through concrete evidence and distinguish goals from delivered results through precise wording. Do not add unconfirmed or confidential details.

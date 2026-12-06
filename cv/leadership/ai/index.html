@@ -50,7 +50,6 @@
   <span class="tag">AI-Native Engineering Leader</span>
   <span class="tag">Product-Oriented Technology Executive</span>
 </div>
-<p>Target roles, not historical job titles.</p>
 
 <h2>Professional summary</h2>
 <p>Technology, product and people - not as separate domains, but as a single discipline. Gabriel Amram is a builder: of products, platforms, organizations and the leaders who run them - grounded in technical depth, shaped by product thinking and connected to business outcomes.</p>
@@ -75,20 +74,20 @@
 
 <h3>Server Foundation, Core Engineering</h3>
 <p><strong>Dates:</strong> 2026–Present</p>
-<h4>Mandate</h4>
+<h5>Mandate</h5>
 <p>Lead foundational engineering capabilities supporting service development and product engineering across monday.com. Primary areas include application-level infrastructure, async communications infrastructure, service architecture, authorization infrastructure, internal developer platforms, service resilience, platform autonomy, engineering velocity and infrastructure efficiency.</p>
 
-<h4>Platform-as-product approach</h4>
+<h5>Platform-as-product approach</h5>
 <p>Gabriel reoriented Server Foundation to operate as a product organization rather than a collection of infrastructure teams. Its internal customers are service owners and product engineering teams. Product outcomes include reducing cognitive load, improving developer experience, increasing engineering velocity, preventing incidents, simplifying infrastructure adoption, reducing organization-wide migration work, increasing platform autonomy and controlling cost.</p>
 
-<h3>mondayCore</h3>
+<h4>mondayCore</h4>
 <p><strong>Type:</strong> Internal developer platform and AI-ready service architecture<br><strong>Leadership contribution:</strong> Initiated, framed, architecturally steered and led organizationally by Gabriel</p>
-<h4>Problem</h4>
+<h5>Problem</h5>
 <p>Service teams were responsible for both business logic and a broad set of infrastructure and non-functional concerns, including infrastructure communication, context propagation, retry policies, circuit breakers, rate limiting, cache policies, resource access, deployment topology, platform policy and vendor-specific integration.</p>
 <p>This model created duplicated implementation, inconsistent service behavior, increased cognitive load, avoidable incidents, slow platform-wide migrations, dependency on service-team roadmaps, overprovisioning, difficult vendor changes and poor suitability for AI coding agents.</p>
-<h4>Strategy</h4>
+<h5>Strategy</h5>
 <p>Create an AI-ready service-development model in which service owners and coding agents primarily implement business logic and declare operational intent. The platform enforces and implements the relevant infrastructure behavior.</p>
-<h4>Architecture</h4>
+<h5>Architecture</h5>
 <ul>
   <li>A thin SDK consumed by services.</li>
   <li>A stable service-facing API.</li>
@@ -98,9 +97,11 @@
   <li>Centralized enforcement of non-functional requirements.</li>
 </ul>
 <p>The sidecar and platform components are designed to own infrastructure communication, resilience, deployment and policy behavior. The value proposition below describes the intended benefits, not a claim that all capabilities are already deployed.</p>
-<h4>Technical direction</h4>
-<p>Gabriel initiated mondayCore and steered the architectural decision with engineers, weighing adoption friction, version drift, platform autonomy, reliability and latency. The intended benefits are organizational as well as technical.</p>
-<h4>Value proposition</h4>
+<h5>Technical direction</h5>
+<p>Gabriel initiated proofs of concept across architectural approaches, personally evaluated one of them and worked with engineers to select the direction based on technical feasibility and the program's requirements: R&amp;D velocity, platform autonomy, resilience, cost optimization, platform development velocity, minimal added latency and security.</p>
+<p>He championed mondayCore with company leadership to secure buy-in and worked with other engineering teams as design partners and to drive adoption. Alongside leading the initiative, he implemented the egress module, wrote guardrails and skills for agentic development, and worked on service scorecards designed to surface policy violations and service health for ongoing measurement by leadership.</p>
+
+<h5>Value proposition</h5>
 <ul>
   <li><strong>Resilience:</strong> consistent platform-level enforcement of safeguards that can prevent avoidable incidents.</li>
   <li><strong>Engineering velocity:</strong> service teams spend more time on business behavior and less on infrastructure integration.</li>
@@ -110,7 +111,7 @@
   <li><strong>Infrastructure efficiency:</strong> topology controls support workload-specific deployment models and reduce overprovisioning.</li>
   <li><strong>Vendor flexibility:</strong> underlying implementations can change without service owners changing business code.</li>
 </ul>
-<h4>Gabriel’s contribution</h4>
+<h5>Gabriel’s contribution</h5>
 <ul>
   <li>Identified the architectural and organizational problem.</li>
   <li>Connected technical fragmentation to incidents, velocity, autonomy and cost.</li>
@@ -120,19 +121,13 @@
   <li>Connected the initiative to company-level outcomes and worked across product and engineering stakeholders.</li>
 </ul>
 
-<h3>Authorization modernization</h3>
-<p><strong>Transformation:</strong> relational authorization model toward a graph-based model.</p>
-<h4>Problem and strategy</h4>
-<p>The prior relational approach created challenges around query performance, scalability, change risk, operational resilience and representing complex relationships and permissions. The direction was to move toward a graph-oriented model capable of representing relationships naturally and supporting higher-scale authorization evaluation.</p>
-<h4>Intended outcomes</h4>
-<p>Faster authorization evaluation, better scalability, stronger resilience, lower change risk, clearer modeling of complex permissions and better support for future product requirements.</p>
-<h4>Gabriel’s contribution</h4>
-<p>Led the responsible group, helped set the architectural direction, connected the infrastructure change to product and company needs, balanced long-term architecture with immediate delivery requirements and worked across engineering and product stakeholders.</p>
+<h4>Authorization modernization and cell architecture</h4>
+<p>Gabriel shaped technical strategy during authorization system modernization and cell architecture migration, working with teams to balance new feature requests, scalability requirements and infrastructure isolation goals without blocking migration progress. The authorization architecture is moving toward a graph-based representation to support more complex permissions, performance and resilience.</p>
 
-<h3>Async communications infrastructure</h3>
-<p>Led the team responsible for monday.com's async communications platform - covering Kafka-based messaging, the reporter service and async communication patterns used across the organization. Ensured reliability, scalability and clear ownership of event-driven infrastructure supporting product engineering teams.</p>
+<h4>Async communications infrastructure</h4>
+<p>Led the team responsible for monday.com's async communications platform - covering Kafka-based messaging, the reporter service and async communication patterns used across the organization. Ensured reliability, scalability and clear ownership of event-driven infrastructure supporting product engineering teams. Contributed directly to backend implementation, production debugging, incident root-cause analysis and cost optimization, applying agentic AI workflows as part of an evolving agentic SDLC.</p>
 
-<h3>Organizational leadership in Server Foundation</h3>
+<h4>Organizational leadership in Server Foundation</h4>
 <ul>
   <li>Led multiple foundational engineering areas and developed technical leaders.</li>
   <li>Aligned team ownership with strategic technical missions.</li>
@@ -144,13 +139,13 @@
 
 <h3>Ecosystem Products</h3>
 <p><strong>Dates:</strong> 2024–2026<br><strong>Products:</strong> WorkForms, WorkDocs and Knowledge<br><strong>Locations:</strong> Tel Aviv and London</p>
-<h4>Mandate</h4>
+<h5>Mandate</h5>
 <p>Lead engineering for products embedded within monday.com’s primary customer experience while substantial enough to require independent product, technology and organizational strategy. Responsibilities included engineering strategy, product and technology direction, architecture, delivery, reliability, performance, team building, leadership development, cross-site management, AI adoption and organizational design.</p>
 
-<h3>WorkForms modernization</h3>
-<h4>Initial state</h4>
+<h4>WorkForms modernization</h4>
+<h5>Initial state</h5>
 <p>WorkForms depended heavily on monday.com’s monolith and shared infrastructure, resulting in tight coupling, limited isolation, scalability concerns, risk to the wider platform during traffic spikes and difficulty scaling campaign-driven workloads independently.</p>
-<h4>Strategy</h4>
+<h5>Strategy</h5>
 <p>Gabriel defined the modernization strategy around three pillars:</p>
 <ul>
   <li><strong>Platform independence:</strong> WorkForms should stay operational when monday experiences issues, and a forms traffic spike should never threaten monday's stability.</li>
@@ -158,17 +153,17 @@
   <li><strong>Ecosystem cohesion:</strong> deepen WorkForms' integration with monday's main products to increase stickiness and coherence across the platform.</li>
 </ul>
 <p>The execution challenge was moving on this strategy while customer feature requests kept arriving. Gabriel reviewed and simplified the existing architecture proposal shortly after joining the group, adapting it to the product strategy he defined. His approach was to tie migration milestones to feature delivery rather than separating them - each architectural improvement created the headroom for the next feature investment. He remained hands-on within the teams he led.</p>
-<h4>Work led</h4>
+<h5>Work led</h5>
 <ul>
   <li>Separated critical WorkForms flows from the monolith.</li>
   <li>Redesigned architecture for higher traffic, stronger isolation and improved resilience.</li>
   <li>Improved observability, service ownership and deployment independence.</li>
   <li>Steered product and technology direction toward AI-native capabilities.</li>
 </ul>
-<h4>Outcomes</h4>
+<h5>Outcomes</h5>
 <p>Greater resilience, 100x higher supported peak request capacity, reduced platform risk, improved isolation, faster and safer deployments, better operational visibility and a stronger foundation for future AI capabilities. Drove meaningful growth in active adoption among large enterprise accounts - the primary strategic segment for WorkForms.</p>
 
-<h3>WorkDocs and Knowledge</h3>
+<h4>WorkDocs and Knowledge</h4>
 <ul>
   <li>Improved product performance by several-fold, contributing to increased active adoption across pro and enterprise tiers - driven by expanded feature coverage, greater scale and improved product trust.</li>
   <li>Built and developed the engineering team.</li>
@@ -178,10 +173,10 @@
   <li>Worked closely with product partners on strategy and priorities.</li>
 </ul>
 
-<h3>AI-native leadership</h3>
+<h4>AI-native leadership</h4>
 <p>Gabriel drove adoption of AI throughout the engineering lifecycle, including planning, technical design, implementation, background coding agents, code review, automated testing, quality assurance, accessibility testing, architecture decisions, monitoring, incident investigation and engineering context. He emphasized designing systems, APIs, rules and organizational practices that allow agents to operate safely and effectively rather than merely adding conversational tools to existing workflows.</p>
 
-<h3>People and organizational leadership</h3>
+<h4>People and organizational leadership</h4>
 <ul>
   <li>Led engineering teams across Tel Aviv and London.</li>
   <li>Built and restructured teams.</li>
