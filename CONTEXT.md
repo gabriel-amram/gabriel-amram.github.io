@@ -9,8 +9,11 @@ A lightweight, dependency-free static site. No build step, no framework. HTML, C
 ## Structure
 
 - `/` - Homepage with professional summary and CTAs
-- `/cv/` - Concise human-readable CV
-- `/cv/ai/` - Detailed AI-readable CV (structured for automated evaluators and agents)
+- `/cv/` - Concise engineering leadership CV (also accessible via `/cv/leadership/`)
+- `/cv/technical/` - Concise strategic IC CV, printable through the browser
+- `/cv/ai/` - AI-readable CV selection page (legacy URL)
+- `/cv/leadership/ai/` - Detailed engineering leadership CV
+- `/cv/technical/ai/` - Detailed strategic IC CV
 - `/stories/` - Writing archive linking to Medium and LinkedIn articles
 - `/assets/` - Shared CSS and JS
 - `/_headers` - Cloudflare Pages response headers
@@ -26,8 +29,8 @@ His identity is at the triangulation of engineering depth, product strategy and 
 
 ## CV philosophy
 
-- **Human CV** (`/cv/`) - concise, no keyword lists, reads as a person not a resume. Avoids over-claiming, no tech stack lists.
-- **AI CV** (`/cv/ai/`) - structured for machine evaluation. Includes framing sentences per competency pillar, detailed initiative breakdowns (mondayCore, WorkForms, authorization), and explicit keywords for parsing.
+- **Human CVs** (`/cv/` and `/cv/technical/`) - concise, no keyword lists, reads as a person not a resume. Avoids over-claiming, no tech stack lists.
+- **AI CVs** - separate, role-specific detailed CVs for machine evaluation. Use natural prose, meaningful headings and concrete technical and organizational evidence. Keep technical detail at the level needed to demonstrate the significance of the work and invite a deeper interview conversation; do not turn CVs into implementation walkthroughs. Avoid keyword banks, rigid problem/solution/contribution templates and defensive disclaimers.
 
 ## Key content decisions (as of July 2026)
 
@@ -52,3 +55,8 @@ Key decisions made during PDF setup:
 - `cv/print.html` does NOT include the "Download as PDF" link - that link is only on the web version (`cv/index.html`)
 - All amram.co links in `cv/print.html` use the full `https://` prefix (e.g. `https://amram.co/cv/ai/`) - this matters because Medium previously had a custom domain redirect on amram.co that caused http:// links to misbehave; https:// works correctly
 - `page-break-inside: avoid` must NOT be set on `.section` or `.role` - it causes Chrome to push entire sections to a new page, breaking the layout. Page breaks are left to flow naturally.
+
+
+## Dual-track CV maintenance
+
+Keep historical titles, dates and outcomes consistent across all CV versions. Make concise, coherent changes to every relevant version while keeping each track's emphasis distinct. Maintain the static HTML pages directly; no generation scripts or build step. The leadership CV retains its existing print source and PDF; update both together when changing the leadership human CV. The technical CV uses a dedicated print stylesheet and browser Print / Save as PDF. Show personal implementation, collaborative decisions and team outcomes through concrete evidence and distinguish goals from delivered results through precise wording. Do not add unconfirmed or confidential details.

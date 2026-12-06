@@ -13,3 +13,7 @@
 /the-career-paths-trident-908bcc914bf8                                      https://medium.com/better-programming/the-career-paths-trident-908bcc914bf8  301
 /the-one-question-you-should-ask-in-a-job-interview-99fc214f60df           https://medium.com/better-programming/the-one-question-you-should-ask-in-a-job-interview-99fc214f60df  301
 /10-commandments-of-successful-code-reviews-1cedb83808ec                   https://medium.com/better-programming/10-commandments-of-successful-code-reviews-1cedb83808ec  301
+
+# Leadership CV alias; retain the existing CV URL and PDF.
+/cv/leadership   /cv/  301
+/cv/leadership/  /cv/  301
