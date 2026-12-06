@@ -8,7 +8,8 @@ Currently Engineering Group Lead at monday.com, leading foundational engineering
 
 ## Professional resources
 
-- Human-readable CV: https://amram.co/cv/
+- Engineering leadership CV: https://amram.co/cv/
+- Technical leadership CV (strategic individual contributor): https://amram.co/cv/technical/
 - Detailed structured CV: https://amram.co/cv/ai/
 - Professional writing: https://amram.co/stories/
 - LinkedIn: https://www.linkedin.com/in/gabrielamram

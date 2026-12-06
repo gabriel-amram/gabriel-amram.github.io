@@ -9,8 +9,8 @@
   <meta property="og:title" content="Gabriel Amram - Detailed AI-Readable CV">
   <meta property="og:description" content="Detailed structured CV for Gabriel Amram covering engineering leadership, platform engineering, AI, product strategy and organizational design.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://amram.co/">
-  <link rel="canonical" href="https://amram.co/">
+  <meta property="og:url" content="https://amram.co/cv/ai/">
+  <link rel="canonical" href="https://amram.co/cv/ai/">
   <link rel="stylesheet" href="/assets/styles.css">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 </head>
@@ -40,10 +40,12 @@
 
 <div class="callout ai-switch">
   <strong>Human reader?</strong>
-  The concise version is available at <a href="/cv/">amram.co/cv</a>.
+  Concise versions are available for <a href="/cv/">engineering leadership</a> and <a href="/cv/technical/">technical leadership</a>.
 </div>
 
 <h2>Target professional categories</h2>
+<p>Two complementary tracks, with the same historical experience and contributions. These are target roles, not past job titles.</p>
+<h3>Engineering leadership</h3>
 <div class="tag-list">
   <span class="tag">VP Engineering</span><span class="tag">Head of Engineering</span><span class="tag">CTO</span>
   <span class="tag">Senior Engineering Director</span><span class="tag">Platform Engineering Leader</span>
@@ -51,10 +53,24 @@
   <span class="tag">Product-Oriented Technology Executive</span>
 </div>
 
+<h3>Strategic technical leadership (individual contributor)</h3>
+<div class="tag-list">
+  <span class="tag">Principal Engineer</span><span class="tag">Senior Staff Engineer</span>
+  <span class="tag">Principal Platform Engineer</span><span class="tag">Technical Architect</span>
+  <span class="tag">Technical Strategy</span>
+</div>
+<p>Target scope: complex distributed systems, zero-to-one product development and cross-domain technical strategy, with direct engineering contribution and influence across teams.</p>
+
 <h2>Professional summary</h2>
 <p>Technology, product and people - not as separate domains, but as a single discipline. Gabriel Amram is a builder: of products, platforms, organizations and the leaders who run them - grounded in technical depth, shaped by product thinking and connected to business outcomes.</p>
 <p>More than 20 years of experience across startup founding and enterprise engineering management, product strategy, platform engineering, distributed systems, data and applied AI. He has operated as a CTO and co-founder, VP R&D and co-founder, and Engineering Group Lead in a large public technology company.</p>
 <p>With a track record of identifying technology inflection points early and moving production systems into new paradigms before they become established practice.</p>
+
+<h2>Role-specific positioning</h2>
+<h3>Engineering leadership</h3>
+<p>Experienced in building and developing engineering organizations, defining technology and product strategy, and leading architectural and organizational transformation through teams.</p>
+<h3>Technical leadership</h3>
+<p>Gabriel deliberately combines technical leadership with hands-on engineering, including production code, proofs of concept, incident investigation and reviews of designs and implementations. His preferred problem domains are distributed systems and complex architecture, zero-to-one product development and technical strategy across multiple domains. He has conceived and steered architectural transformations, and personally designed and implemented most of Brew's early production LLM agent architecture.</p>
 
 <h2>Core competencies</h2>
 <h3>Technology</h3>
@@ -96,6 +112,8 @@
   <li>Centralized enforcement of non-functional requirements.</li>
 </ul>
 <p>The sidecar and platform components handle ingress and egress communication, resource communication, context propagation, deployment-topology awareness, retry behavior, circuit breaking, rate limiting, cache-policy and TTL enforcement, platform policies, infrastructure abstraction and vendor-specific implementation.</p>
+<h4>Architectural trade-offs</h4>
+<p>Gabriel originated the concept and proposed and evaluated architectural approaches in collaboration with engineers, selecting the direction together. The group considered a third-party distributed application runtime (including Dapr), but it did not meet all requirements; a fat SDK, which would retain version drift, adoption campaigns and dependence on service teams; and centralized infrastructure services, which would introduce a single point of failure. Alternative sidecar integration approaches, including native bridges and gRPC calls, were evaluated against latency and overhead constraints.</p>
 <h4>Value proposition</h4>
 <ul>
   <li><strong>Resilience:</strong> consistent platform-level enforcement of safeguards that can prevent avoidable incidents.</li>
@@ -111,7 +129,7 @@
   <li>Identified the architectural and organizational problem.</li>
   <li>Connected technical fragmentation to incidents, velocity, autonomy and cost.</li>
   <li>Defined the platform-as-product framing.</li>
-  <li>Initiated the mondayCore program and steered its architecture.</li>
+  <li>Conceived and initiated the mondayCore program, proposed architectural approaches and steered the selection of the architecture in collaboration with engineers.</li>
   <li>Led the responsible organization and aligned the initiative with AI-native engineering.</li>
   <li>Connected the initiative to company-level outcomes and worked across product and engineering stakeholders.</li>
 </ul>
@@ -153,7 +171,7 @@
   <li><strong>Feature competitiveness:</strong> close the gap with dedicated forms products on core customer requests, so users have no reason to leave monday's ecosystem for a competing tool.</li>
   <li><strong>Ecosystem cohesion:</strong> deepen WorkForms' integration with monday's main products to increase stickiness and coherence across the platform.</li>
 </ul>
-<p>The execution challenge was moving on this strategy while customer feature requests kept arriving. Gabriel's approach was to tie migration milestones to feature delivery rather than separating them - each architectural improvement created the headroom for the next feature investment.</p>
+<p>The execution challenge was moving on this strategy while customer feature requests kept arriving. Gabriel reviewed and simplified the existing architecture proposal shortly after joining the group, adapting it to the product strategy he defined. His approach was to tie migration milestones to feature delivery rather than separating them - each architectural improvement created the headroom for the next feature investment. He remained hands-on within the teams he led.</p>
 <h4>Work led</h4>
 <ul>
   <li>Separated critical WorkForms flows from the monolith.</li>
@@ -162,7 +180,7 @@
   <li>Steered product and technology direction toward AI-native capabilities.</li>
 </ul>
 <h4>Outcomes</h4>
-<p>Greater resilience, higher supported scale, reduced platform risk, improved isolation, faster and safer deployments, better operational visibility and a stronger foundation for future AI capabilities. Drove meaningful growth in active adoption among large enterprise accounts - the primary strategic segment for WorkForms.</p>
+<p>Greater resilience, 100x higher supported peak request capacity, reduced platform risk, improved isolation, faster and safer deployments, better operational visibility and a stronger foundation for future AI capabilities. Drove meaningful growth in active adoption among large enterprise accounts - the primary strategic segment for WorkForms.</p>
 
 <h3>WorkDocs and Knowledge</h3>
 <ul>
@@ -208,13 +226,13 @@
 
 <h3>Marketing strategy agent (2022)</h3>
 <p>In late 2022, when ChatGPT was released, Gabriel spearheaded a strategic pivot to rebuild the strategy layer as an LLM-based expert agent. While early tooling such as LangChain was emerging, it was not yet production-ready and carried significant survival risk - the decision was made to build the orchestration architecture in-house rather than take a dependency on unproven frameworks.</p>
-<h4>Architecture</h4>
+<h4>Architecture and personal contribution</h4>
+<p>Gabriel personally designed and implemented most of the agent architecture. In the absence of mature frameworks, orchestration, context management and retrieval-based caching had to be developed in-house.</p>
 <ul>
-  <li>An orchestrator agent that decomposed user queries and routed to specialized sub-agents.</li>
-  <li>Specialized sub-agents: an expert SQL executor, a graph and chart renderer, an analysis and reasoning agent and others.</li>
-  <li>Multi-tenant data isolation enforced at the agent level - no data leakage across customer boundaries.</li>
-  <li>Domain constraints to prevent out-of-scope responses.</li>
-  <li>Caching of answers and chains-of-thought for cost optimization.</li>
+  <li>An asynchronous orchestrator agent invoked specialized agents as tools, handling question generalization, SQL generation, deterministic tool execution, chart and graph creation, and answer synthesis.</li>
+  <li>User, account and company context was propagated to the orchestrator and downstream agents. Data access was scoped to the tenant independently of agent instructions; agents worked against tenant-filtered data interfaces.</li>
+  <li>Domain constraints limited out-of-scope responses.</li>
+  <li>Vector-search-based retrieval supported context management, prompt caching and reuse of prior intermediate reasoning outputs for cost optimization.</li>
 </ul>
 <h4>Organizational dimension</h4>
 <p>Spearheading this shift required changing the mental model of company leadership and all of R&D. At the time, LLM-native product development was not yet an established pattern. Gabriel led the case for this architectural direction and drove the organizational change needed to execute it - making Brew an early mover in production agentic systems.</p>

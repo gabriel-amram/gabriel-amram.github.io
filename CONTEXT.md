@@ -9,7 +9,8 @@ A lightweight, dependency-free static site. No build step, no framework. HTML, C
 ## Structure
 
 - `/` - Homepage with professional summary and CTAs
-- `/cv/` - Concise human-readable CV
+- `/cv/` - Concise engineering leadership CV (also accessible via `/cv/leadership/`)
+- `/cv/technical/` - Concise strategic IC CV, printable through the browser; detailed AI CV is the shared factual reference
 - `/cv/ai/` - Detailed AI-readable CV (structured for automated evaluators and agents)
 - `/stories/` - Writing archive linking to Medium and LinkedIn articles
 - `/assets/` - Shared CSS and JS
@@ -52,3 +53,8 @@ Key decisions made during PDF setup:
 - `cv/print.html` does NOT include the "Download as PDF" link - that link is only on the web version (`cv/index.html`)
 - All amram.co links in `cv/print.html` use the full `https://` prefix (e.g. `https://amram.co/cv/ai/`) - this matters because Medium previously had a custom domain redirect on amram.co that caused http:// links to misbehave; https:// works correctly
 - `page-break-inside: avoid` must NOT be set on `.section` or `.role` - it causes Chrome to push entire sections to a new page, breaking the layout. Page breaks are left to flow naturally.
+
+
+## Dual-track CV maintenance
+
+Keep historical titles, dates and outcomes consistent across CV variants. The leadership CV retains its existing print source and PDF. The technical CV uses a dedicated print stylesheet and browser Print / Save as PDF. Update all relevant variants when facts change, while keeping emphasis distinct. Distinguish personal implementation, collaborative decisions, team outcomes and future goals. Do not add unconfirmed or confidential details.

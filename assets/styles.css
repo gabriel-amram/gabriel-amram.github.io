@@ -127,3 +127,23 @@ article.ai p, article.ai li { max-width: 880px; }
   .grid { grid-template-columns: repeat(3, 1fr); }
   .two-col { grid-template-columns: 1fr 1fr; }
 }
+
+.cv-switch { color: var(--muted); font-size: .95rem; }
+.cv-switch [aria-current="page"] { color: var(--text); font-weight: 680; }
+.technical-cv button.button { font: inherit; font-weight: 680; cursor: pointer; }
+@media print {
+  .cv-switch { display: none !important; }
+  @page technical { size: A4; margin: 15mm; }
+  .technical-cv { page: technical; font-size: 10pt; line-height: 1.35; }
+  .technical-cv .hero { padding: 0 0 12px; }
+  .technical-cv .lede { font-size: 12pt; margin: 8px 0; }
+  .technical-cv .meta { margin: 6px 0; }
+  .technical-cv .section, .technical-cv .role { break-inside: auto; page-break-inside: auto; padding: 10px 0; }
+  .technical-cv h2 { margin-bottom: 8px; font-size: 15pt; }
+  .technical-cv h3 { font-size: 12pt; }
+  .technical-cv h2, .technical-cv h3, .technical-cv h4 { break-after: avoid; }
+  .technical-cv .subrole { margin-top: 10px; }
+  .technical-cv .grid { gap: 8px; }
+  .technical-cv .card { padding: 8px; }
+  .technical-cv p, .technical-cv li { margin: 4px 0; }
+}
