@@ -30,7 +30,7 @@ His identity is at the triangulation of engineering depth, product strategy and 
 ## CV philosophy
 
 - **Human CVs** (`/cv/` and `/cv/technical/`) - concise, no keyword lists, reads as a person not a resume. Avoids over-claiming, no tech stack lists.
-- **AI CVs** - separate, role-specific detailed CVs for machine evaluation. Use natural prose, meaningful headings and concrete technical and organizational evidence. Avoid keyword banks, rigid problem/solution/contribution templates and defensive disclaimers.
+- **AI CVs** - separate, role-specific detailed CVs for machine evaluation. Use natural prose, meaningful headings and concrete technical and organizational evidence. Keep technical detail at the level needed to demonstrate the significance of the work and invite a deeper interview conversation; do not turn CVs into implementation walkthroughs. Avoid keyword banks, rigid problem/solution/contribution templates and defensive disclaimers.
 
 ## Key content decisions (as of July 2026)
 
