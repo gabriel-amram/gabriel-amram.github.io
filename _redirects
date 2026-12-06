@@ -17,3 +17,6 @@
 # Leadership CV alias; retain the existing CV URL and PDF.
 /cv/leadership   /cv/  301
 /cv/leadership/  /cv/  301
+
+# Maintenance sources are not website content.
+/scripts/*  /  302
